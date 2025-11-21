@@ -4,7 +4,7 @@ Tags: woocommerce, payment gateway, epoint, azerbaijan, payment
 Requires at least: 5.0
 Tested up to: 6.4
 Requires PHP: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +24,7 @@ This plugin enables WooCommerce store owners to accept online payments through t
 * **Multi-language Support**: Supports Azerbaijani, English, and Russian
 * **Responsive Design**: Works seamlessly on all devices
 * **Copy-to-Clipboard**: Easy copying of callback URLs for Epoint configuration
+* **HPOS Compatible**: Fully compatible with WooCommerce High-Performance Order Storage (Custom Order Tables)
 
 = Requirements =
 
@@ -185,6 +186,11 @@ Go to WooCommerce → Status → Logs and select logs starting with `epoint-` or
 
 == Changelog ==
 
+= 1.1.0 =
+* Added: WooCommerce High-Performance Order Storage (HPOS) compatibility
+* Added: Declared compatibility with custom order tables
+* Updated: Documentation to reflect HPOS support
+
 = 1.0.0 =
 * Initial release
 * Payment processing functionality
@@ -196,6 +202,9 @@ Go to WooCommerce → Status → Logs and select logs starting with `epoint-` or
 * Multi-language support
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Added support for WooCommerce High-Performance Order Storage (HPOS). Recommended update for all users.
 
 = 1.0.0 =
 Initial release of Epoint Payment Gateway for WooCommerce.

@@ -3,7 +3,7 @@
  * Plugin Name: Epoint Payment Gateway for WooCommerce
  * Plugin URI: https://epoint.az
  * Description: Accept payments via Epoint payment gateway in your WooCommerce store
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: Serkan Algur
  * Author URI: https://serkanalgur.com.tr
  * Text Domain: epoint-payment-gateway
@@ -22,7 +22,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('EPOINT_PLUGIN_VERSION', '1.0.0');
+define('EPOINT_PLUGIN_VERSION', '1.1.0');
 define('EPOINT_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('EPOINT_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('EPOINT_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -66,6 +66,15 @@ function epoint_init_gateway() {
     add_filter('woocommerce_payment_gateways', 'epoint_add_gateway');
 }
 add_action('plugins_loaded', 'epoint_init_gateway');
+
+/**
+ * Declare compatibility with WooCommerce features
+ */
+add_action('before_woocommerce_init', function() {
+    if (class_exists(\Automattic\WooCommerce\Utilities\FeaturesUtil::class)) {
+        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility('custom_order_tables', __FILE__, true);
+    }
+});
 
 /**
  * Add Epoint gateway to WooCommerce

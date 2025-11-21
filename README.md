@@ -16,6 +16,7 @@ This plugin enables WooCommerce store owners to accept online payments through t
 - ✅ **Multi-language Support**: Supports Azerbaijani, English, and Russian
 - ✅ **Responsive Design**: Works seamlessly on all devices
 - ✅ **Copy-to-Clipboard**: Easy copying of callback URLs for Epoint configuration
+- ✅ **HPOS Compatible**: Fully compatible with WooCommerce High-Performance Order Storage (Custom Order Tables)
 
 ## Requirements
 
@@ -172,6 +173,11 @@ For support and questions:
 - **WooCommerce Issues**: Refer to WooCommerce documentation
 
 ## Changelog
+
+### Version 1.1.0
+- Added: WooCommerce High-Performance Order Storage (HPOS) compatibility
+- Added: Declared compatibility with custom order tables
+- Updated: Documentation to reflect HPOS support
 
 ### Version 1.0.0
 - Initial release
