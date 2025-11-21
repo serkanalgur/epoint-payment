@@ -1,0 +1,159 @@
+/* Epoint Payment Gateway Admin Styles */
+
+/* URL Section Styling */
+.epoint-url-section-info {
+    background: #f8f9fa;
+    border-left: 4px solid #2271b1;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+.epoint-url-section-info p {
+    margin: 8px 0;
+}
+
+.epoint-url-section-info strong {
+    color: #1d2327;
+}
+
+.epoint-url-section-info .notice {
+    margin: 15px 0;
+    padding: 10px 15px;
+}
+
+.epoint-url-section-info .notice p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.epoint-url-list {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+.epoint-url-list li {
+    padding: 8px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.epoint-url-list .dashicons {
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.epoint-url-list li:nth-child(1) .dashicons {
+    color: #00a32a;
+}
+
+.epoint-url-list li:nth-child(2) .dashicons {
+    color: #d63638;
+}
+
+.epoint-url-list li:nth-child(3) .dashicons {
+    color: #2271b1;
+}
+
+/* URL Input Wrapper */
+.epoint-url-input-wrapper {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    max-width: 100%;
+}
+
+.epoint-url-input-wrapper input.epoint-url-field {
+    flex: 1;
+    min-width: 0;
+    font-family: monospace;
+    background-color: #f6f7f7;
+    border: 1px solid #c3c4c7;
+    padding: 8px 12px;
+}
+
+.epoint-url-input-wrapper input.epoint-url-field:focus {
+    background-color: #fff;
+    border-color: #2271b1;
+    outline: 2px solid transparent;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* Copy Button */
+.epoint-copy-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.epoint-copy-btn .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+}
+
+.epoint-copy-btn:hover {
+    background-color: #2271b1;
+    color: #fff;
+    border-color: #2271b1;
+}
+
+.epoint-copy-btn.copied {
+    background-color: #00a32a;
+    color: #fff;
+    border-color: #00a32a;
+}
+
+.epoint-copy-btn.copied .dashicons-clipboard:before {
+    content: "\f147"; /* dashicons-yes */
+}
+
+/* Responsive Design */
+@media screen and (max-width: 782px) {
+    .epoint-url-input-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .epoint-copy-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Settings Form Enhancements */
+.woocommerce_page_wc-settings .form-table tr:has(.epoint-url-field) {
+    background-color: #f9f9f9;
+}
+
+.woocommerce_page_wc-settings .form-table tr:has(.epoint-url-field) th {
+    padding-top: 15px;
+}
+
+.woocommerce_page_wc-settings .form-table tr:has(.epoint-url-field) td {
+    padding-top: 15px;
+}
+
+/* Title Section */
+.woocommerce_page_wc-settings .form-table tr:has(#woocommerce_epoint_url_section) th,
+.woocommerce_page_wc-settings .form-table tr:has(#woocommerce_epoint_url_section) td {
+    padding-top: 25px;
+}
+
+/* Help Text */
+.woocommerce_page_wc-settings .form-table .description {
+    font-size: 13px;
+    color: #646970;
+}
+
+.epoint-url-field + .epoint-copy-btn + .description {
+    margin-top: 8px;
+}
